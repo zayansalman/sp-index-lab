@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-11-30",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3246,
+  "n_trading_days": 3247,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-11-27"
+    "end": "2026-11-30"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
   "top_20_tickers": [
-    "NVDA",
     "AAPL",
+    "NVDA",
     "GOOGL",
     "MSFT",
     "AMZN",
@@ -31,8 +31,8 @@
     "INTC"
   ],
   "top_50_tickers": [
-    "NVDA",
     "AAPL",
+    "NVDA",
     "GOOGL",
     "MSFT",
     "AMZN",
@@ -61,8 +61,8 @@
     "PG",
     "MRK",
     "UNH",
-    "CAT",
     "GE",
+    "CAT",
     "HD",
     "PM",
     "MS",
@@ -84,15 +84,15 @@
   ],
   "headline": {
     "r_squared_at_20": 0.950383,
-    "sp500_cagr": 0.13292,
-    "mirror_cagr": 0.164638,
-    "mirror_alpha": 0.021005,
-    "equal_cagr": 0.155703,
-    "equal_alpha": 0.023694,
+    "sp500_cagr": 0.133447,
+    "mirror_cagr": 0.165818,
+    "mirror_alpha": 0.021597,
+    "equal_cagr": 0.156496,
+    "equal_alpha": 0.023959,
     "net_of_costs": true,
     "alpha_cagr": 0.195786,
-    "alpha_sharpe": 0.832414,
-    "alpha_jensen": 0.033454,
+    "alpha_sharpe": 0.832382,
+    "alpha_jensen": 0.033455,
     "alpha_max_drawdown": -0.320268
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-11-28T04:06:41.960495+00:00"
+  "generated_at": "2026-12-01T11:03:22.403911+00:00"
 }

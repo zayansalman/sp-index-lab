@@ -172,7 +172,7 @@
       "bin_start": 0.706,
       "bin_end": 0.8031,
       "bin_center": 0.7546,
-      "count": 39
+      "count": 40
     },
     {
       "bin_start": 0.8031,
@@ -301,15 +301,15 @@
       "count": 1
     }
   ],
-  "n_observations": 3245,
+  "n_observations": 3246,
   "unit": "percentage_points",
   "stats": {
-    "mean": 0.0132,
-    "std": 0.4252,
-    "median": 0.0133,
+    "mean": 0.0134,
+    "std": 0.4253,
+    "median": 0.0135,
     "min": -2.012,
     "max": 2.8416,
-    "skewness": 0.1161,
-    "kurtosis": 2.6872
+    "skewness": 0.1159,
+    "kurtosis": 2.6813
   }
 }
