@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3247,
+  "n_trading_days": 3248,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -80,20 +80,20 @@
     "GILD",
     "VZ",
     "DIS",
-    "CRM"
+    "QCOM"
   ],
   "headline": {
-    "r_squared_at_20": 0.950383,
-    "sp500_cagr": 0.133447,
-    "mirror_cagr": 0.165818,
-    "mirror_alpha": 0.021597,
-    "equal_cagr": 0.156496,
-    "equal_alpha": 0.023959,
+    "r_squared_at_20": 0.950184,
+    "sp500_cagr": 0.134122,
+    "mirror_cagr": 0.16708,
+    "mirror_alpha": 0.022143,
+    "equal_cagr": 0.158285,
+    "equal_alpha": 0.025192,
     "net_of_costs": true,
-    "alpha_cagr": 0.195786,
-    "alpha_sharpe": 0.832382,
-    "alpha_jensen": 0.033455,
-    "alpha_max_drawdown": -0.320268
+    "alpha_cagr": 0.19386,
+    "alpha_sharpe": 0.821754,
+    "alpha_jensen": 0.031383,
+    "alpha_max_drawdown": -0.321141
   },
   "research": {
     "dev_winner_spec": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-01T11:03:22.403911+00:00"
+  "generated_at": "2026-12-02T17:42:38.247871+00:00"
 }
