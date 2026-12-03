@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3248,
+  "n_trading_days": 3249,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -84,15 +84,15 @@
   ],
   "headline": {
     "r_squared_at_20": 0.950184,
-    "sp500_cagr": 0.134122,
-    "mirror_cagr": 0.16708,
-    "mirror_alpha": 0.022143,
-    "equal_cagr": 0.158285,
-    "equal_alpha": 0.025192,
+    "sp500_cagr": 0.134055,
+    "mirror_cagr": 0.166345,
+    "mirror_alpha": 0.02148,
+    "equal_cagr": 0.157992,
+    "equal_alpha": 0.024964,
     "net_of_costs": true,
     "alpha_cagr": 0.19386,
-    "alpha_sharpe": 0.821754,
-    "alpha_jensen": 0.031383,
+    "alpha_sharpe": 0.821721,
+    "alpha_jensen": 0.031384,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-02T17:42:38.247871+00:00"
+  "generated_at": "2026-12-03T21:42:02.308203+00:00"
 }
