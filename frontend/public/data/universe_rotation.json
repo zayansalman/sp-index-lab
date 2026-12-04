@@ -2,11 +2,11 @@
   "summary": {
     "n_rebalances": 156,
     "first": "2014-01-31",
-    "last": "2026-12-02",
+    "last": "2026-12-03",
     "distinct_tickers": 43,
     "entries": 69,
     "exits": 69,
-    "avg_names_replaced_per_year": 5.38,
+    "avg_names_replaced_per_year": 5.37,
     "never_left": [
       "AAPL",
       "AMZN",
@@ -4504,7 +4504,7 @@
       ]
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tickers": [
         "AAPL",
         "ABBV",
