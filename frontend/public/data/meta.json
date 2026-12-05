@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3250,
+  "n_trading_days": 3251,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-03"
+    "end": "2026-12-04"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -78,21 +78,21 @@
     "AXP",
     "C",
     "GILD",
-    "VZ",
     "DIS",
+    "VZ",
     "QCOM"
   ],
   "headline": {
     "r_squared_at_20": 0.950184,
-    "sp500_cagr": 0.134073,
-    "mirror_cagr": 0.165906,
-    "mirror_alpha": 0.021022,
-    "equal_cagr": 0.158102,
-    "equal_alpha": 0.025056,
+    "sp500_cagr": 0.132741,
+    "mirror_cagr": 0.163326,
+    "mirror_alpha": 0.019849,
+    "equal_cagr": 0.156164,
+    "equal_alpha": 0.02441,
     "net_of_costs": true,
     "alpha_cagr": 0.19386,
-    "alpha_sharpe": 0.821688,
-    "alpha_jensen": 0.031384,
+    "alpha_sharpe": 0.821655,
+    "alpha_jensen": 0.031385,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-04T11:12:51.347650+00:00"
+  "generated_at": "2026-12-05T03:45:21.642103+00:00"
 }
