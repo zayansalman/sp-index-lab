@@ -1,146 +1,146 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "n_holdings": 20,
   "holdings": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "weight": 0.143371,
+      "weight": 0.143782,
       "sector": "Technology",
-      "last_price": 345.869995
+      "last_price": 349.459991
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corp.",
-      "weight": 0.139382,
+      "weight": 0.138516,
       "sector": "Technology",
-      "last_price": 138.809998
+      "last_price": 130.869995
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
-      "weight": 0.112741,
+      "weight": 0.112605,
       "sector": "Communication Services",
-      "last_price": 285.390015
+      "last_price": 287.75
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corp.",
-      "weight": 0.109805,
+      "weight": 0.10983,
       "sector": "Technology",
-      "last_price": 450.0
+      "last_price": 458.570007
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc.",
-      "weight": 0.079577,
+      "weight": 0.079674,
       "sector": "Consumer Discretionary",
-      "last_price": 254.520004
+      "last_price": 255.259995
     },
     {
       "ticker": "META",
       "name": "Meta Platforms Inc.",
-      "weight": 0.049158,
+      "weight": 0.049266,
       "sector": "Communication Services",
-      "last_price": 625.700012
+      "last_price": 650.599976
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "weight": 0.046964,
+      "weight": 0.046899,
       "sector": "Technology",
-      "last_price": 317.179993
+      "last_price": 310.220001
     },
     {
       "ticker": "TSLA",
       "name": "Tesla Inc.",
-      "weight": 0.043247,
+      "weight": 0.043304,
       "sector": "Consumer Discretionary",
-      "last_price": 410.649994
+      "last_price": 368.119995
     },
     {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway Inc.",
-      "weight": 0.033135,
+      "weight": 0.033248,
       "sector": "Financials",
-      "last_price": 581.950012
+      "last_price": 576.280029
     },
     {
       "ticker": "LLY",
       "name": "Eli Lilly and Co.",
-      "weight": 0.032785,
+      "weight": 0.032953,
       "sector": "Health Care",
-      "last_price": 1424.069946
+      "last_price": 1428.540039
     },
     {
       "ticker": "MU",
       "name": "Micron Technology Inc.",
-      "weight": 0.029002,
+      "weight": 0.028872,
       "sector": "Technology",
-      "last_price": 727.080017
+      "last_price": 678.119995
     },
     {
       "ticker": "WMT",
       "name": "Walmart Inc.",
-      "weight": 0.026957,
+      "weight": 0.027064,
       "sector": "Consumer Staples",
-      "last_price": 126.760002
+      "last_price": 125.720001
     },
     {
       "ticker": "JPM",
       "name": "JPMorgan Chase & Co.",
-      "weight": 0.02574,
+      "weight": 0.025727,
       "sector": "Financials",
-      "last_price": 317.850006
+      "last_price": 314.779999
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices Inc.",
-      "weight": 0.02553,
+      "weight": 0.025506,
       "sector": "Technology",
-      "last_price": 451.140015
+      "last_price": 428.690002
     },
     {
       "ticker": "V",
       "name": "Visa Inc.",
-      "weight": 0.021386,
+      "weight": 0.02147,
       "sector": "Financials",
-      "last_price": 430.970001
+      "last_price": 433.559998
     },
     {
       "ticker": "XOM",
       "name": "Exxon Mobil Corp.",
-      "weight": 0.019736,
+      "weight": 0.019765,
       "sector": "Energy",
-      "last_price": 162.300003
+      "last_price": 162.149994
     },
     {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "weight": 0.018598,
+      "weight": 0.018621,
       "sector": "Health Care",
-      "last_price": 268.290009
+      "last_price": 267.910004
     },
     {
       "ticker": "MA",
       "name": "Mastercard Inc.",
-      "weight": 0.015385,
+      "weight": 0.015446,
       "sector": "Financials",
-      "last_price": 668.059998
+      "last_price": 674.549988
     },
     {
       "ticker": "ABBV",
       "name": "AbbVie Inc.",
-      "weight": 0.014224,
+      "weight": 0.014275,
       "sector": "Health Care",
-      "last_price": 289.549988
+      "last_price": 289.369995
     },
     {
       "ticker": "INTC",
       "name": "Intel Corp.",
-      "weight": 0.013276,
+      "weight": 0.013175,
       "sector": "Technology",
-      "last_price": 58.509998
+      "last_price": 55.639999
     }
   ]
 }
