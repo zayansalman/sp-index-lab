@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3253,
+  "n_trading_days": 3254,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-08"
+    "end": "2026-12-09"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -55,8 +55,8 @@
     "PLTR",
     "CVX",
     "CSCO",
-    "ORCL",
     "KO",
+    "ORCL",
     "PG",
     "BAC",
     "MRK",
@@ -84,14 +84,14 @@
   ],
   "headline": {
     "r_squared_at_20": 0.950184,
-    "sp500_cagr": 0.132181,
-    "mirror_cagr": 0.162649,
-    "mirror_alpha": 0.019786,
-    "equal_cagr": 0.154922,
-    "equal_alpha": 0.023714,
+    "sp500_cagr": 0.132151,
+    "mirror_cagr": 0.162496,
+    "mirror_alpha": 0.019666,
+    "equal_cagr": 0.155311,
+    "equal_alpha": 0.024132,
     "net_of_costs": true,
     "alpha_cagr": 0.19386,
-    "alpha_sharpe": 0.821589,
+    "alpha_sharpe": 0.821555,
     "alpha_jensen": 0.031387,
     "alpha_max_drawdown": -0.321141
   },
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-09T06:58:25.062790+00:00"
+  "generated_at": "2026-12-10T10:36:51.065411+00:00"
 }
