@@ -1,134 +1,102 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "strategies": {
     "spn_alpha": [
       {
         "ticker": "AAPL",
         "name": "Apple Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 352.269989,
+        "last_price": 341.429993,
         "rank": 1
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corp.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 132.820007,
+        "last_price": 125.57,
         "rank": 2
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Communication Services",
-        "last_price": 282.540009,
+        "last_price": 271.980011,
         "rank": 3
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft Corp.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 457.890015,
+        "last_price": 441.600006,
         "rank": 4
       },
       {
         "ticker": "AMZN",
         "name": "Amazon.com Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Consumer Discretionary",
-        "last_price": 257.549988,
+        "last_price": 249.889999,
         "rank": 5
       },
       {
         "ticker": "META",
         "name": "Meta Platforms Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Communication Services",
-        "last_price": 651.169983,
+        "last_price": 649.340027,
         "rank": 6
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 316.369995,
+        "last_price": 322.660004,
         "rank": 7
       },
       {
         "ticker": "TSLA",
         "name": "Tesla Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Consumer Discretionary",
-        "last_price": 349.019989,
+        "last_price": 347.869995,
         "rank": 8
       },
       {
         "ticker": "BRK-B",
         "name": "Berkshire Hathaway Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Financials",
-        "last_price": 571.48999,
+        "last_price": 563.549988,
         "rank": 9
       },
       {
         "ticker": "LLY",
         "name": "Eli Lilly and Co.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Health Care",
-        "last_price": 1407.689941,
+        "last_price": 1369.97998,
         "rank": 10
       },
       {
         "ticker": "MU",
         "name": "Micron Technology Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 739.080017,
+        "last_price": 709.77002,
         "rank": 11
       },
       {
         "ticker": "WMT",
         "name": "Walmart Inc.",
-        "weight": 0.0625,
+        "weight": 0.083333,
         "sector": "Consumer Staples",
-        "last_price": 126.220001,
+        "last_price": 124.620003,
         "rank": 12
-      },
-      {
-        "ticker": "JPM",
-        "name": "JPMorgan Chase & Co.",
-        "weight": 0.0625,
-        "sector": "Financials",
-        "last_price": 312.690002,
-        "rank": 13
-      },
-      {
-        "ticker": "AMD",
-        "name": "Advanced Micro Devices Inc.",
-        "weight": 0.0625,
-        "sector": "Technology",
-        "last_price": 437.850006,
-        "rank": 14
-      },
-      {
-        "ticker": "V",
-        "name": "Visa Inc.",
-        "weight": 0.0625,
-        "sector": "Financials",
-        "last_price": 439.720001,
-        "rank": 15
-      },
-      {
-        "ticker": "XOM",
-        "name": "Exxon Mobil Corp.",
-        "weight": 0.0625,
-        "sector": "Energy",
-        "last_price": 163.309998,
-        "rank": 16
       }
     ]
   }
