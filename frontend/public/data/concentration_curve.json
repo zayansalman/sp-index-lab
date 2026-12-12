@@ -3,306 +3,306 @@
     {
       "n_stocks": 1,
       "ticker_added": "NVDA",
-      "r_squared": 0.401331,
-      "marginal_r_squared": 0.401331
+      "r_squared": 0.503074,
+      "marginal_r_squared": 0.503074
     },
     {
       "n_stocks": 2,
-      "ticker_added": "MSFT",
-      "r_squared": 0.479063,
-      "marginal_r_squared": 0.077732
+      "ticker_added": "AAPL",
+      "r_squared": 0.585416,
+      "marginal_r_squared": 0.082342
     },
     {
       "n_stocks": 3,
-      "ticker_added": "AAPL",
-      "r_squared": 0.555799,
-      "marginal_r_squared": 0.076735
+      "ticker_added": "MSFT",
+      "r_squared": 0.639796,
+      "marginal_r_squared": 0.05438
     },
     {
       "n_stocks": 4,
       "ticker_added": "GOOGL",
-      "r_squared": 0.669293,
-      "marginal_r_squared": 0.113495
+      "r_squared": 0.722172,
+      "marginal_r_squared": 0.082375
     },
     {
       "n_stocks": 5,
       "ticker_added": "AMZN",
-      "r_squared": 0.693372,
-      "marginal_r_squared": 0.024079
+      "r_squared": 0.743391,
+      "marginal_r_squared": 0.021219
     },
     {
       "n_stocks": 6,
       "ticker_added": "META",
-      "r_squared": 0.705404,
-      "marginal_r_squared": 0.012032
+      "r_squared": 0.753729,
+      "marginal_r_squared": 0.010338
     },
     {
       "n_stocks": 7,
-      "ticker_added": "AVGO",
-      "r_squared": 0.761554,
-      "marginal_r_squared": 0.05615
+      "ticker_added": "TSLA",
+      "r_squared": 0.793006,
+      "marginal_r_squared": 0.039277
     },
     {
       "n_stocks": 8,
-      "ticker_added": "TSLA",
-      "r_squared": 0.793338,
-      "marginal_r_squared": 0.031784
+      "ticker_added": "AVGO",
+      "r_squared": 0.824553,
+      "marginal_r_squared": 0.031547
     },
     {
       "n_stocks": 9,
       "ticker_added": "BRK-B",
-      "r_squared": 0.804765,
-      "marginal_r_squared": 0.011428
+      "r_squared": 0.835682,
+      "marginal_r_squared": 0.011128
     },
     {
       "n_stocks": 10,
-      "ticker_added": "ORCL",
-      "r_squared": 0.808973,
-      "marginal_r_squared": 0.004208
+      "ticker_added": "WMT",
+      "r_squared": 0.842398,
+      "marginal_r_squared": 0.006717
     },
     {
       "n_stocks": 11,
-      "ticker_added": "WMT",
-      "r_squared": 0.816506,
-      "marginal_r_squared": 0.007533
+      "ticker_added": "JPM",
+      "r_squared": 0.888153,
+      "marginal_r_squared": 0.045755
     },
     {
       "n_stocks": 12,
-      "ticker_added": "JPM",
-      "r_squared": 0.868095,
-      "marginal_r_squared": 0.051589
+      "ticker_added": "ORCL",
+      "r_squared": 0.891275,
+      "marginal_r_squared": 0.003122
     },
     {
       "n_stocks": 13,
       "ticker_added": "LLY",
-      "r_squared": 0.876221,
-      "marginal_r_squared": 0.008125
+      "r_squared": 0.897253,
+      "marginal_r_squared": 0.005978
     },
     {
       "n_stocks": 14,
       "ticker_added": "V",
-      "r_squared": 0.880925,
-      "marginal_r_squared": 0.004704
+      "r_squared": 0.901555,
+      "marginal_r_squared": 0.004302
     },
     {
       "n_stocks": 15,
       "ticker_added": "MA",
-      "r_squared": 0.881282,
-      "marginal_r_squared": 0.000357
+      "r_squared": 0.901557,
+      "marginal_r_squared": 2e-06
     },
     {
       "n_stocks": 16,
-      "ticker_added": "NFLX",
-      "r_squared": 0.881676,
-      "marginal_r_squared": 0.000395
+      "ticker_added": "XOM",
+      "r_squared": 0.90156,
+      "marginal_r_squared": 3e-06
     },
     {
       "n_stocks": 17,
-      "ticker_added": "XOM",
-      "r_squared": 0.881688,
-      "marginal_r_squared": 1.2e-05
+      "ticker_added": "NFLX",
+      "r_squared": 0.901563,
+      "marginal_r_squared": 3e-06
     },
     {
       "n_stocks": 18,
       "ticker_added": "JNJ",
-      "r_squared": 0.882389,
-      "marginal_r_squared": 0.000701
+      "r_squared": 0.903105,
+      "marginal_r_squared": 0.001542
     },
     {
       "n_stocks": 19,
       "ticker_added": "PLTR",
-      "r_squared": 0.882724,
-      "marginal_r_squared": 0.000336
+      "r_squared": 0.903619,
+      "marginal_r_squared": 0.000513
     },
     {
       "n_stocks": 20,
       "ticker_added": "COST",
-      "r_squared": 0.884286,
-      "marginal_r_squared": 0.001562
+      "r_squared": 0.904083,
+      "marginal_r_squared": 0.000464
     },
     {
       "n_stocks": 21,
-      "ticker_added": "HD",
-      "r_squared": 0.902892,
-      "marginal_r_squared": 0.018606
+      "ticker_added": "ABBV",
+      "r_squared": 0.904281,
+      "marginal_r_squared": 0.000198
     },
     {
       "n_stocks": 22,
-      "ticker_added": "ABBV",
-      "r_squared": 0.905637,
-      "marginal_r_squared": 0.002745
+      "ticker_added": "HD",
+      "r_squared": 0.917891,
+      "marginal_r_squared": 0.01361
     },
     {
       "n_stocks": 23,
-      "ticker_added": "PG",
-      "r_squared": 0.905651,
-      "marginal_r_squared": 1.4e-05
+      "ticker_added": "BAC",
+      "r_squared": 0.918093,
+      "marginal_r_squared": 0.000202
     },
     {
       "n_stocks": 24,
-      "ticker_added": "BAC",
-      "r_squared": 0.90775,
-      "marginal_r_squared": 0.0021
+      "ticker_added": "AMD",
+      "r_squared": 0.945068,
+      "marginal_r_squared": 0.026974
     },
     {
       "n_stocks": 25,
-      "ticker_added": "AMD",
-      "r_squared": 0.936051,
-      "marginal_r_squared": 0.028301
+      "ticker_added": "PG",
+      "r_squared": 0.945652,
+      "marginal_r_squared": 0.000584
     },
     {
       "n_stocks": 26,
-      "ticker_added": "CVX",
-      "r_squared": 0.936055,
-      "marginal_r_squared": 4e-06
+      "ticker_added": "GE",
+      "r_squared": 0.946648,
+      "marginal_r_squared": 0.000996
     },
     {
       "n_stocks": 27,
       "ticker_added": "UNH",
-      "r_squared": 0.936474,
-      "marginal_r_squared": 0.000419
+      "r_squared": 0.947956,
+      "marginal_r_squared": 0.001308
     },
     {
       "n_stocks": 28,
-      "ticker_added": "GE",
-      "r_squared": 0.937367,
-      "marginal_r_squared": 0.000893
+      "ticker_added": "CVX",
+      "r_squared": 0.94801,
+      "marginal_r_squared": 5.4e-05
     },
     {
       "n_stocks": 29,
       "ticker_added": "KO",
-      "r_squared": 0.937406,
-      "marginal_r_squared": 3.9e-05
+      "r_squared": 0.948081,
+      "marginal_r_squared": 7.2e-05
     },
     {
       "n_stocks": 30,
       "ticker_added": "CSCO",
-      "r_squared": 0.941557,
-      "marginal_r_squared": 0.004151
+      "r_squared": 0.952538,
+      "marginal_r_squared": 0.004457
     },
     {
       "n_stocks": 31,
       "ticker_added": "IBM",
-      "r_squared": 0.942067,
-      "marginal_r_squared": 0.00051
+      "r_squared": 0.952983,
+      "marginal_r_squared": 0.000445
     },
     {
       "n_stocks": 32,
-      "ticker_added": "PM",
-      "r_squared": 0.942511,
-      "marginal_r_squared": 0.000445
+      "ticker_added": "MS",
+      "r_squared": 0.955774,
+      "marginal_r_squared": 0.002792
     },
     {
       "n_stocks": 33,
       "ticker_added": "WFC",
-      "r_squared": 0.942514,
-      "marginal_r_squared": 3e-06
+      "r_squared": 0.955782,
+      "marginal_r_squared": 7e-06
     },
     {
       "n_stocks": 34,
-      "ticker_added": "TMUS",
-      "r_squared": 0.942974,
-      "marginal_r_squared": 0.00046
+      "ticker_added": "CAT",
+      "r_squared": 0.968951,
+      "marginal_r_squared": 0.013169
     },
     {
       "n_stocks": 35,
-      "ticker_added": "MS",
-      "r_squared": 0.946173,
-      "marginal_r_squared": 0.003199
+      "ticker_added": "PM",
+      "r_squared": 0.969245,
+      "marginal_r_squared": 0.000294
     },
     {
       "n_stocks": 36,
-      "ticker_added": "ABT",
-      "r_squared": 0.946907,
-      "marginal_r_squared": 0.000734
+      "ticker_added": "MU",
+      "r_squared": 0.975819,
+      "marginal_r_squared": 0.006574
     },
     {
       "n_stocks": 37,
       "ticker_added": "AXP",
-      "r_squared": 0.947114,
-      "marginal_r_squared": 0.000207
+      "r_squared": 0.976024,
+      "marginal_r_squared": 0.000206
     },
     {
       "n_stocks": 38,
-      "ticker_added": "GS",
-      "r_squared": 0.947546,
-      "marginal_r_squared": 0.000432
+      "ticker_added": "TMUS",
+      "r_squared": 0.976064,
+      "marginal_r_squared": 4e-05
     },
     {
       "n_stocks": 39,
-      "ticker_added": "RTX",
-      "r_squared": 0.947917,
-      "marginal_r_squared": 0.000371
+      "ticker_added": "GS",
+      "r_squared": 0.97622,
+      "marginal_r_squared": 0.000156
     },
     {
       "n_stocks": 40,
-      "ticker_added": "CAT",
-      "r_squared": 0.962883,
-      "marginal_r_squared": 0.014966
-    },
-    {
-      "n_stocks": 41,
-      "ticker_added": "MCD",
-      "r_squared": 0.96304,
-      "marginal_r_squared": 0.000157
-    },
-    {
-      "n_stocks": 42,
-      "ticker_added": "LIN",
-      "r_squared": 0.96377,
-      "marginal_r_squared": 0.00073
-    },
-    {
-      "n_stocks": 43,
-      "ticker_added": "MRK",
-      "r_squared": 0.964867,
-      "marginal_r_squared": 0.001097
-    },
-    {
-      "n_stocks": 44,
-      "ticker_added": "CRM",
-      "r_squared": 0.966227,
-      "marginal_r_squared": 0.001359
-    },
-    {
-      "n_stocks": 45,
-      "ticker_added": "PEP",
-      "r_squared": 0.966475,
-      "marginal_r_squared": 0.000249
-    },
-    {
-      "n_stocks": 46,
-      "ticker_added": "MU",
-      "r_squared": 0.975346,
-      "marginal_r_squared": 0.00887
-    },
-    {
-      "n_stocks": 47,
-      "ticker_added": "DIS",
-      "r_squared": 0.976027,
-      "marginal_r_squared": 0.000681
-    },
-    {
-      "n_stocks": 48,
-      "ticker_added": "UBER",
-      "r_squared": 0.976027,
+      "ticker_added": "RTX",
+      "r_squared": 0.976221,
       "marginal_r_squared": 0.0
     },
     {
-      "n_stocks": 49,
+      "n_stocks": 41,
+      "ticker_added": "ABT",
+      "r_squared": 0.977316,
+      "marginal_r_squared": 0.001095
+    },
+    {
+      "n_stocks": 42,
+      "ticker_added": "MRK",
+      "r_squared": 0.977361,
+      "marginal_r_squared": 4.5e-05
+    },
+    {
+      "n_stocks": 43,
+      "ticker_added": "MCD",
+      "r_squared": 0.977399,
+      "marginal_r_squared": 3.8e-05
+    },
+    {
+      "n_stocks": 44,
       "ticker_added": "TMO",
-      "r_squared": 0.97652,
-      "marginal_r_squared": 0.000493
+      "r_squared": 0.977751,
+      "marginal_r_squared": 0.000352
+    },
+    {
+      "n_stocks": 45,
+      "ticker_added": "CRM",
+      "r_squared": 0.979195,
+      "marginal_r_squared": 0.001444
+    },
+    {
+      "n_stocks": 46,
+      "ticker_added": "LIN",
+      "r_squared": 0.979484,
+      "marginal_r_squared": 0.000289
+    },
+    {
+      "n_stocks": 47,
+      "ticker_added": "PEP",
+      "r_squared": 0.979506,
+      "marginal_r_squared": 2.2e-05
+    },
+    {
+      "n_stocks": 48,
+      "ticker_added": "INTC",
+      "r_squared": 0.980376,
+      "marginal_r_squared": 0.00087
+    },
+    {
+      "n_stocks": 49,
+      "ticker_added": "UBER",
+      "r_squared": 0.980587,
+      "marginal_r_squared": 0.000211
     },
     {
       "n_stocks": 50,
-      "ticker_added": "NOW",
-      "r_squared": 0.976652,
-      "marginal_r_squared": 0.000132
+      "ticker_added": "DIS",
+      "r_squared": 0.981147,
+      "marginal_r_squared": 0.00056
     }
   ],
-  "r_squared_at_20": 0.950184,
-  "r_squared_at_20_latest": 0.884286,
+  "r_squared_at_20": 0.949864,
+  "r_squared_at_20_latest": 0.904083,
   "r_squared_windows": [
     {
       "window_start": "2014-01-03",
@@ -1018,6 +1018,11 @@
       "window_start": "2025-11-11",
       "window_end": "2026-11-11",
       "r_squared_at_20": 0.884286
+    },
+    {
+      "window_start": "2025-12-11",
+      "window_end": "2026-12-11",
+      "r_squared_at_20": 0.904083
     }
   ],
   "method": "pit_rolling_ols_252d_step21d"

@@ -2,49 +2,49 @@
   "decomposition": [
     {
       "n_stocks": 5,
-      "r_squared": 0.781661,
+      "r_squared": 0.781395,
       "r_squared_min": 0.559267,
       "r_squared_max": 0.947217
     },
     {
       "n_stocks": 10,
-      "r_squared": 0.902219,
+      "r_squared": 0.901804,
       "r_squared_min": 0.791809,
       "r_squared_max": 0.976393
     },
     {
       "n_stocks": 15,
-      "r_squared": 0.930251,
+      "r_squared": 0.930051,
       "r_squared_min": 0.819715,
       "r_squared_max": 0.982961
     },
     {
       "n_stocks": 20,
-      "r_squared": 0.950184,
+      "r_squared": 0.949864,
       "r_squared_min": 0.858798,
       "r_squared_max": 0.988844
     },
     {
       "n_stocks": 25,
-      "r_squared": 0.960522,
+      "r_squared": 0.960418,
       "r_squared_min": 0.887016,
       "r_squared_max": 0.992531
     },
     {
       "n_stocks": 30,
-      "r_squared": 0.968713,
+      "r_squared": 0.968601,
       "r_squared_min": 0.894476,
       "r_squared_max": 0.993611
     },
     {
       "n_stocks": 40,
-      "r_squared": 0.9791,
+      "r_squared": 0.97908,
       "r_squared_min": 0.930433,
       "r_squared_max": 0.995363
     },
     {
       "n_stocks": 50,
-      "r_squared": 0.985152,
+      "r_squared": 0.985124,
       "r_squared_min": 0.948016,
       "r_squared_max": 0.996853
     }
@@ -55,154 +55,154 @@
     "window_days": 252,
     "step_days": 21,
     "ladder": {
-      "investable_cap": 0.8093,
-      "investable_equal": 0.9149,
-      "ols_ceiling": 0.950184
+      "investable_cap": 0.8088,
+      "investable_equal": 0.9143,
+      "ols_ceiling": 0.949864
     },
     "by_n": [
       {
         "n": 5,
         "weighting": "cap",
         "tracking_error": 0.1259,
-        "replication_r2": 0.3328,
+        "replication_r2": 0.3327,
         "te_min": 0.0573,
         "te_max": 0.1966,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 10,
         "weighting": "cap",
-        "tracking_error": 0.0958,
-        "replication_r2": 0.5887,
+        "tracking_error": 0.0959,
+        "replication_r2": 0.588,
         "te_min": 0.0413,
         "te_max": 0.1438,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 15,
         "weighting": "cap",
-        "tracking_error": 0.0778,
-        "replication_r2": 0.7308,
+        "tracking_error": 0.0779,
+        "replication_r2": 0.7305,
         "te_min": 0.0419,
         "te_max": 0.1209,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 20,
         "weighting": "cap",
-        "tracking_error": 0.0651,
-        "replication_r2": 0.8093,
+        "tracking_error": 0.0652,
+        "replication_r2": 0.8088,
         "te_min": 0.036,
         "te_max": 0.102,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 25,
         "weighting": "cap",
-        "tracking_error": 0.057,
-        "replication_r2": 0.8527,
+        "tracking_error": 0.0572,
+        "replication_r2": 0.8522,
         "te_min": 0.0312,
         "te_max": 0.0917,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 30,
         "weighting": "cap",
-        "tracking_error": 0.0518,
-        "replication_r2": 0.8782,
+        "tracking_error": 0.0519,
+        "replication_r2": 0.8779,
         "te_min": 0.0269,
         "te_max": 0.0847,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 40,
         "weighting": "cap",
-        "tracking_error": 0.0452,
-        "replication_r2": 0.9079,
+        "tracking_error": 0.0453,
+        "replication_r2": 0.9077,
         "te_min": 0.0218,
         "te_max": 0.0765,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 50,
         "weighting": "cap",
-        "tracking_error": 0.0404,
-        "replication_r2": 0.9264,
+        "tracking_error": 0.0405,
+        "replication_r2": 0.9262,
         "te_min": 0.0197,
         "te_max": 0.0672,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 5,
         "weighting": "equal",
         "tracking_error": 0.131,
-        "replication_r2": 0.3119,
+        "replication_r2": 0.3117,
         "te_min": 0.0582,
         "te_max": 0.2001,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 10,
         "weighting": "equal",
-        "tracking_error": 0.0827,
-        "replication_r2": 0.675,
+        "tracking_error": 0.0829,
+        "replication_r2": 0.6738,
         "te_min": 0.0417,
         "te_max": 0.1365,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 15,
         "weighting": "equal",
-        "tracking_error": 0.0558,
-        "replication_r2": 0.8528,
+        "tracking_error": 0.0559,
+        "replication_r2": 0.8524,
         "te_min": 0.0342,
         "te_max": 0.0812,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 20,
         "weighting": "equal",
-        "tracking_error": 0.0416,
-        "replication_r2": 0.9149,
+        "tracking_error": 0.0417,
+        "replication_r2": 0.9143,
         "te_min": 0.0287,
-        "te_max": 0.0619,
-        "n_windows": 143
+        "te_max": 0.0635,
+        "n_windows": 144
       },
       {
         "n": 25,
         "weighting": "equal",
-        "tracking_error": 0.0365,
-        "replication_r2": 0.9342,
+        "tracking_error": 0.0367,
+        "replication_r2": 0.9338,
         "te_min": 0.0259,
-        "te_max": 0.0534,
-        "n_windows": 143
+        "te_max": 0.0555,
+        "n_windows": 144
       },
       {
         "n": 30,
         "weighting": "equal",
-        "tracking_error": 0.0345,
-        "replication_r2": 0.9426,
+        "tracking_error": 0.0346,
+        "replication_r2": 0.9423,
         "te_min": 0.0248,
-        "te_max": 0.0474,
-        "n_windows": 143
+        "te_max": 0.0483,
+        "n_windows": 144
       },
       {
         "n": 40,
         "weighting": "equal",
-        "tracking_error": 0.0313,
-        "replication_r2": 0.9529,
+        "tracking_error": 0.0314,
+        "replication_r2": 0.9526,
         "te_min": 0.0193,
         "te_max": 0.051,
-        "n_windows": 143
+        "n_windows": 144
       },
       {
         "n": 50,
         "weighting": "equal",
-        "tracking_error": 0.0286,
-        "replication_r2": 0.9591,
+        "tracking_error": 0.0288,
+        "replication_r2": 0.9586,
         "te_min": 0.0169,
-        "te_max": 0.0515,
-        "n_windows": 143
+        "te_max": 0.0522,
+        "n_windows": 144
       }
     ]
   },
