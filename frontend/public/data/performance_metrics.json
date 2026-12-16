@@ -19,14 +19,14 @@
     }
   },
   "sp20_mirror": {
-    "total_return": 5.737824,
-    "cagr": 0.159108,
-    "annualised_volatility": 0.200703,
-    "sharpe_ratio": 0.69581,
-    "sortino_ratio": 0.889638,
+    "total_return": 5.64849,
+    "cagr": 0.157859,
+    "annualised_volatility": 0.200709,
+    "sharpe_ratio": 0.689565,
+    "sortino_ratio": 0.881929,
     "max_drawdown": -0.325379,
-    "calmar_ratio": 0.488991,
-    "n_years": 12.920635,
+    "calmar_ratio": 0.485153,
+    "n_years": 12.924603,
     "excess_return": 0.030434,
     "tracking_error": 0.067625,
     "information_ratio": 0.450039,
@@ -34,26 +34,26 @@
     "alpha": 0.020092,
     "best_day": 0.123603,
     "worst_day": -0.113868,
-    "win_rate": 0.556818,
-    "avg_daily_return": 0.000666,
+    "win_rate": 0.556647,
+    "avg_daily_return": 0.000662,
     "window": {
       "start": "2014-01-02",
-      "end": "2026-12-14",
-      "n_years": 12.92
+      "end": "2026-12-15",
+      "n_years": 12.93
     },
-    "gross_cagr": 0.159729,
-    "gross_sharpe": 0.698902,
-    "annualized_turnover": 0.843888
+    "gross_cagr": 0.15848,
+    "gross_sharpe": 0.692653,
+    "annualized_turnover": 0.843629
   },
   "sp20_equal": {
-    "total_return": 5.257996,
-    "cagr": 0.152499,
-    "annualised_volatility": 0.177124,
-    "sharpe_ratio": 0.751124,
-    "sortino_ratio": 0.939039,
+    "total_return": 5.185483,
+    "cagr": 0.15141,
+    "annualised_volatility": 0.17713,
+    "sharpe_ratio": 0.744953,
+    "sortino_ratio": 0.931608,
     "max_drawdown": -0.327186,
-    "calmar_ratio": 0.466093,
-    "n_years": 12.920635,
+    "calmar_ratio": 0.462765,
+    "n_years": 12.924603,
     "excess_return": 0.023825,
     "tracking_error": 0.043275,
     "information_ratio": 0.550555,
@@ -61,16 +61,16 @@
     "alpha": 0.024775,
     "best_day": 0.104924,
     "worst_day": -0.11274,
-    "win_rate": 0.552211,
-    "avg_daily_return": 0.000626,
+    "win_rate": 0.552042,
+    "avg_daily_return": 0.000622,
     "window": {
       "start": "2014-01-02",
-      "end": "2026-12-14",
-      "n_years": 12.92
+      "end": "2026-12-15",
+      "n_years": 12.93
     },
-    "gross_cagr": 0.15338,
-    "gross_sharpe": 0.756092,
-    "annualized_turnover": 1.168957
+    "gross_cagr": 0.15229,
+    "gross_sharpe": 0.749914,
+    "annualized_turnover": 1.168598
   },
   "spn_alpha": {
     "total_return": 5.339502,

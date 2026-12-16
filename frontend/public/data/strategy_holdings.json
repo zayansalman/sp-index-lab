@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "strategies": {
     "spn_alpha": [
       {
@@ -7,7 +7,7 @@
         "name": "Apple Inc.",
         "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 332.670013,
+        "last_price": 327.679993,
         "rank": 1
       },
       {
@@ -15,7 +15,7 @@
         "name": "NVIDIA Corp.",
         "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 123.620003,
+        "last_price": 119.220001,
         "rank": 2
       },
       {
@@ -23,7 +23,7 @@
         "name": "Alphabet Inc.",
         "weight": 0.083333,
         "sector": "Communication Services",
-        "last_price": 266.589996,
+        "last_price": 262.570007,
         "rank": 3
       },
       {
@@ -31,7 +31,7 @@
         "name": "Microsoft Corp.",
         "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 428.190002,
+        "last_price": 422.279999,
         "rank": 4
       },
       {
@@ -39,7 +39,7 @@
         "name": "Amazon.com Inc.",
         "weight": 0.083333,
         "sector": "Consumer Discretionary",
-        "last_price": 253.279999,
+        "last_price": 250.869995,
         "rank": 5
       },
       {
@@ -47,7 +47,7 @@
         "name": "Meta Platforms Inc.",
         "weight": 0.083333,
         "sector": "Communication Services",
-        "last_price": 659.140015,
+        "last_price": 657.719971,
         "rank": 6
       },
       {
@@ -55,7 +55,7 @@
         "name": "Broadcom Inc.",
         "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 348.119995,
+        "last_price": 349.950012,
         "rank": 7
       },
       {
@@ -63,23 +63,23 @@
         "name": "Tesla Inc.",
         "weight": 0.083333,
         "sector": "Consumer Discretionary",
-        "last_price": 362.570007,
+        "last_price": 366.179993,
         "rank": 8
-      },
-      {
-        "ticker": "BRK-B",
-        "name": "Berkshire Hathaway Inc.",
-        "weight": 0.083333,
-        "sector": "Financials",
-        "last_price": 561.380005,
-        "rank": 9
       },
       {
         "ticker": "LLY",
         "name": "Eli Lilly and Co.",
         "weight": 0.083333,
         "sector": "Health Care",
-        "last_price": 1363.349976,
+        "last_price": 1347.47998,
+        "rank": 9
+      },
+      {
+        "ticker": "BRK-B",
+        "name": "Berkshire Hathaway Inc.",
+        "weight": 0.083333,
+        "sector": "Financials",
+        "last_price": 554.25,
         "rank": 10
       },
       {
@@ -87,7 +87,7 @@
         "name": "Micron Technology Inc.",
         "weight": 0.083333,
         "sector": "Technology",
-        "last_price": 739.650024,
+        "last_price": 743.26001,
         "rank": 11
       },
       {
@@ -95,7 +95,7 @@
         "name": "Walmart Inc.",
         "weight": 0.083333,
         "sector": "Consumer Staples",
-        "last_price": 122.599998,
+        "last_price": 120.360001,
         "rank": 12
       }
     ]
