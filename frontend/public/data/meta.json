@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3258,
+  "n_trading_days": 3259,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -69,8 +69,8 @@
     "NFLX",
     "RTX",
     "TXN",
-    "GS",
     "TMO",
+    "GS",
     "WFC",
     "AMGN",
     "LIN",
@@ -84,15 +84,15 @@
   ],
   "headline": {
     "r_squared_at_20": 0.949864,
-    "sp500_cagr": 0.128674,
-    "mirror_cagr": 0.157859,
-    "mirror_alpha": 0.020092,
-    "equal_cagr": 0.15141,
-    "equal_alpha": 0.024775,
+    "sp500_cagr": 0.128475,
+    "mirror_cagr": 0.159034,
+    "mirror_alpha": 0.020238,
+    "equal_cagr": 0.152835,
+    "equal_alpha": 0.025297,
     "net_of_costs": true,
     "alpha_cagr": 0.184397,
-    "alpha_sharpe": 0.772104,
-    "alpha_jensen": 0.030428,
+    "alpha_sharpe": 0.772037,
+    "alpha_jensen": 0.030429,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-16T09:59:43.323131+00:00"
+  "generated_at": "2026-12-17T02:39:44.599720+00:00"
 }

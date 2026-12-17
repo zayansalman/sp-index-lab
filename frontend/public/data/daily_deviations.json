@@ -124,7 +124,7 @@
       "bin_start": -0.0712,
       "bin_end": 0.0259,
       "bin_center": -0.0227,
-      "count": 422
+      "count": 423
     },
     {
       "bin_start": 0.0259,
@@ -136,7 +136,7 @@
       "bin_start": 0.1231,
       "bin_end": 0.2202,
       "bin_center": 0.1717,
-      "count": 319
+      "count": 320
     },
     {
       "bin_start": 0.2202,
@@ -301,15 +301,15 @@
       "count": 1
     }
   ],
-  "n_observations": 3256,
+  "n_observations": 3258,
   "unit": "percentage_points",
   "stats": {
     "mean": 0.0128,
-    "std": 0.426,
+    "std": 0.4258,
     "median": 0.0128,
     "min": -2.0143,
     "max": 2.8434,
-    "skewness": 0.1092,
-    "kurtosis": 2.6722
+    "skewness": 0.109,
+    "kurtosis": 2.6749
   }
 }
