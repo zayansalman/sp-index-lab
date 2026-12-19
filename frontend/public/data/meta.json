@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3260,
+  "n_trading_days": 3261,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-17"
+    "end": "2026-12-18"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -52,8 +52,8 @@
     "ABBV",
     "COST",
     "PLTR",
-    "INTC",
     "CSCO",
+    "INTC",
     "CVX",
     "KO",
     "ORCL",
@@ -73,26 +73,26 @@
     "GS",
     "WFC",
     "AMGN",
-    "LIN",
     "IBM",
+    "LIN",
     "AXP",
-    "C",
     "GILD",
+    "C",
     "DIS",
     "VZ",
     "PEP"
   ],
   "headline": {
     "r_squared_at_20": 0.949864,
-    "sp500_cagr": 0.131178,
-    "mirror_cagr": 0.162976,
-    "mirror_alpha": 0.021127,
-    "equal_cagr": 0.15619,
-    "equal_alpha": 0.025908,
+    "sp500_cagr": 0.132401,
+    "mirror_cagr": 0.164305,
+    "mirror_alpha": 0.021119,
+    "equal_cagr": 0.156994,
+    "equal_alpha": 0.025519,
     "net_of_costs": true,
     "alpha_cagr": 0.184397,
-    "alpha_sharpe": 0.772003,
-    "alpha_jensen": 0.03043,
+    "alpha_sharpe": 0.77197,
+    "alpha_jensen": 0.030431,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-18T01:39:54.022244+00:00"
+  "generated_at": "2026-12-19T01:31:23.258039+00:00"
 }
