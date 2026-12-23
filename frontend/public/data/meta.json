@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3262,
+  "n_trading_days": 3263,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -19,8 +19,8 @@
     "TSLA",
     "LLY",
     "BRK-B",
-    "MU",
     "WMT",
+    "MU",
     "JPM",
     "AMD",
     "V",
@@ -41,8 +41,8 @@
     "TSLA",
     "LLY",
     "BRK-B",
-    "MU",
     "WMT",
+    "MU",
     "JPM",
     "AMD",
     "V",
@@ -66,8 +66,8 @@
     "PM",
     "CAT",
     "MS",
-    "NFLX",
     "RTX",
+    "NFLX",
     "TXN",
     "TMO",
     "GS",
@@ -76,23 +76,23 @@
     "IBM",
     "LIN",
     "AXP",
-    "GILD",
     "DIS",
+    "GILD",
     "C",
     "VZ",
     "PEP"
   ],
   "headline": {
     "r_squared_at_20": 0.949864,
-    "sp500_cagr": 0.132935,
-    "mirror_cagr": 0.165156,
-    "mirror_alpha": 0.021381,
-    "equal_cagr": 0.157531,
-    "equal_alpha": 0.025526,
+    "sp500_cagr": 0.132521,
+    "mirror_cagr": 0.164409,
+    "mirror_alpha": 0.021084,
+    "equal_cagr": 0.156978,
+    "equal_alpha": 0.025381,
     "net_of_costs": true,
     "alpha_cagr": 0.184397,
-    "alpha_sharpe": 0.771936,
-    "alpha_jensen": 0.030431,
+    "alpha_sharpe": 0.771902,
+    "alpha_jensen": 0.030432,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-22T03:27:22.102584+00:00"
+  "generated_at": "2026-12-23T02:42:56.311574+00:00"
 }
