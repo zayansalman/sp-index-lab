@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3263,
+  "n_trading_days": 3264,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-22"
+    "end": "2026-12-23"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -54,10 +54,10 @@
     "PLTR",
     "CSCO",
     "CVX",
-    "INTC",
     "KO",
-    "ORCL",
+    "INTC",
     "PG",
+    "ORCL",
     "MRK",
     "BAC",
     "UNH",
@@ -67,8 +67,8 @@
     "CAT",
     "MS",
     "RTX",
-    "NFLX",
     "TXN",
+    "NFLX",
     "TMO",
     "GS",
     "WFC",
@@ -80,19 +80,19 @@
     "GILD",
     "C",
     "VZ",
-    "PEP"
+    "MCD"
   ],
   "headline": {
     "r_squared_at_20": 0.949864,
-    "sp500_cagr": 0.132521,
-    "mirror_cagr": 0.164409,
-    "mirror_alpha": 0.021084,
-    "equal_cagr": 0.156978,
-    "equal_alpha": 0.025381,
+    "sp500_cagr": 0.133199,
+    "mirror_cagr": 0.16521,
+    "mirror_alpha": 0.021141,
+    "equal_cagr": 0.157656,
+    "equal_alpha": 0.025387,
     "net_of_costs": true,
     "alpha_cagr": 0.184397,
-    "alpha_sharpe": 0.771902,
-    "alpha_jensen": 0.030432,
+    "alpha_sharpe": 0.771868,
+    "alpha_jensen": 0.030433,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-23T02:42:56.311574+00:00"
+  "generated_at": "2026-12-24T02:54:46.913042+00:00"
 }
