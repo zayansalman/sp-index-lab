@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "inception_date": "2014-01-02",
-  "n_trading_days": 3264,
+  "n_trading_days": 3265,
   "date_range": {
     "start": "2014-01-02",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "benchmark": "^SP500TR",
   "universe_method": "pit_membership_cap_proxy",
@@ -17,8 +17,8 @@
     "META",
     "AVGO",
     "TSLA",
-    "LLY",
     "BRK-B",
+    "LLY",
     "WMT",
     "MU",
     "JPM",
@@ -39,8 +39,8 @@
     "META",
     "AVGO",
     "TSLA",
-    "LLY",
     "BRK-B",
+    "LLY",
     "WMT",
     "MU",
     "JPM",
@@ -84,15 +84,15 @@
   ],
   "headline": {
     "r_squared_at_20": 0.949864,
-    "sp500_cagr": 0.133199,
-    "mirror_cagr": 0.16521,
-    "mirror_alpha": 0.021141,
-    "equal_cagr": 0.157656,
-    "equal_alpha": 0.025387,
+    "sp500_cagr": 0.13378,
+    "mirror_cagr": 0.165745,
+    "mirror_alpha": 0.021043,
+    "equal_cagr": 0.158012,
+    "equal_alpha": 0.025171,
     "net_of_costs": true,
     "alpha_cagr": 0.184397,
-    "alpha_sharpe": 0.771868,
-    "alpha_jensen": 0.030433,
+    "alpha_sharpe": 0.771834,
+    "alpha_jensen": 0.030434,
     "alpha_max_drawdown": -0.321141
   },
   "research": {
@@ -144,5 +144,5 @@
     },
     "retained_result": null
   },
-  "generated_at": "2026-12-24T02:54:46.913042+00:00"
+  "generated_at": "2026-12-25T02:43:16.976986+00:00"
 }
